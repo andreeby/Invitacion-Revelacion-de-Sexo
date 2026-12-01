@@ -1,0 +1,24 @@
+/* Teléfonos pequeños */
+@media (max-width: 374px) {
+  .choices { gap: 8px; }
+  .choice__card strong { font-size: .64rem; letter-spacing: .08em; }
+  .countdown div { min-width: 54px; }
+  .music__info { display: none; }
+  .music { padding-right: 4px; }
+}
+
+/* Tablet y escritorio: la invitación se mantiene como pieza vertical */
+@media (min-width: 481px) {
+  body { padding: 28px 0; }
+  .invitation { box-shadow: 0 20px 60px rgba(80, 70, 60, .14); border-radius: 4px; min-height: calc(100svh - 56px); }
+  .cover { min-height: calc(100svh - 56px); }
+}
+
+/* Reducción de movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .after-cover .fx { transform: none; }
+  .bits { display: none; }
+}
+

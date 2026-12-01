@@ -1,0 +1,24 @@
+:root {
+  /* Paleta neutra */
+  --paper: #F9F6F0;
+  --white: #FFFFFF;
+  --cream: #EFE8DC;
+  --sand: #DFD3C3;
+  --stone: #7C766E;
+  --charcoal: #4A4642;
+  --pearl: #B8B8B8;
+  --outer: #ECE7DF;
+
+  /* Tipografías */
+  --font-script: 'Great Vibes', cursive;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', system-ui, sans-serif;
+
+  --shadow: 0 8px 25px rgba(80, 70, 60, 0.08);
+  --shadow-lift: 0 14px 34px rgba(80, 70, 60, 0.14);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --maxw: 480px;
+
+  --texture: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .27  0 0 0 0 .24  0 0 0 .055 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
