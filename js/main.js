@@ -27,9 +27,7 @@ const invitationConfig = {
     items: [
       "Pañales",
       "Productos de higiene para el bebé",
-      "Ropita de tonos neutros",
-      "Chuches para los antojitos de la mamá",
-      "Y recuerda, si quieres brindar con nosotros, trae tu bebida!"
+      "Ropita de tonos neutros"
     ],
     note: "Tu detalle será recibido con muchísimo cariño.",
     link: "",                              // opcional: enlace externo a una lista
